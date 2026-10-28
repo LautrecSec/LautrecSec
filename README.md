@@ -7,4 +7,4 @@ CTFs/Red Teaming/Cloud and AI Security :) <br>
 </div>
 <br>
 
-I’m looking to collaborate with passionate people who are into CTFs and AI Hacking/ Purple Teaming AI <br><br>
+I’m looking to collaborate with passionate people who are into CTFs and AI Hacking and all things Cloud Security related! <br><br>
