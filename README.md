@@ -1,5 +1,3 @@
-# Simon Kudla
-
 ![LautrecSec, Simon Kudla's AI red teaming field notes](./assets/amber-passage.svg)
 
 I work on AI red teaming at **Extreme Networks**. The question I keep coming back to is simple: **what can an agent actually do with the permissions it has?** My public projects look at that question from three angles.
